@@ -1,7 +1,7 @@
-/* Xay offline shell 1.0.0 (ee80d1cd) — keeps the app's files on the phone. Never stores records: they live in IndexedDB,
+/* Xay offline shell 1.0.0 (4ea00b14) — keeps the app's files on the phone. Never stores records: they live in IndexedDB,
    which this worker never touches. A new version waits until the app asks for it (no takeover while a form is open). */
-var CACHE = 'xay-shell-ee80d1cd';
-var PRECACHE = ["./","index.html","app.39c1046d.js","styles.2bc1bcbf.css","config.js","manifest.webmanifest","icons/icon-192.png","icons/icon-512.png","https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js","https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css","https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;600&family=Noto+Sans+Lao:wght@400;600&display=swap"];
+var CACHE = 'xay-shell-4ea00b14';
+var PRECACHE = ["./","index.html","app.65e0b2f1.js","styles.f78d1c4e.css","config.js","manifest.webmanifest","icons/icon-192.png","icons/icon-512.png","https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js","https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css","https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;600&family=Noto+Sans+Lao:wght@400;600&display=swap"];
 var RUNTIME = /^https:\/\/(cdnjs\.cloudflare\.com|cdn\.jsdelivr\.net|fonts\.googleapis\.com|fonts\.gstatic\.com)\//;
 self.addEventListener('install', function (e) {
   e.waitUntil(caches.open(CACHE).then(function (c) {
