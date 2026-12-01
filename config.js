@@ -1,0 +1,1 @@
+window.XAY_CONFIG = {"apiUrl":"https://script.google.com/macros/s/AKfycbyCE0LPdUveYvQzIvfwbtTk9JJBldFAZ9rhT5WqmwTTPHj6A0FMo8jE5aoFglnx9ieQ/exec","appUrl":"https://xaylor-Hmong.github.io/xay-survey-app/","version":"1.0.0","shell":"e935b3bd"};
