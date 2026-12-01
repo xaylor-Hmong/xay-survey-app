@@ -1,1 +1,1 @@
-window.XAY_CONFIG = {"apiUrl":"https://script.google.com/macros/s/AKfycbycE8FLlTkPKuin1hwSqu1pLdmGhZR3iHpfhsRTQF4len-BjPLGvuU8E-rNHOMsKGMp/exec","appUrl":"https://xaylor-Hmong.github.io/xay-survey-app/","version":"1.0.0","shell":"238013ff"};
+window.XAY_CONFIG = {"apiUrl":"https://script.google.com/macros/s/AKfycby0BlVCvK0vcf-2kb6zWMrNg3rnqsnD-XK3h-YnI4MrRim6pzR7qGOWME4jakwsyH7L/exec","appUrl":"https://xaylor-Hmong.github.io/xay-survey-app/","version":"1.0.0","shell":"41d2378b"};
